@@ -17,8 +17,8 @@ With the rise of microservices, a new abstraction took the industry by storm in 
 
 And now the tricky part. Modern containers-based solutions are usually implemented in two main logical pieces:
 
-    A containers control plane that is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers. This is also sometimes referred to as the container orchestration layer.
-    A containers data plane that is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network. From a practical perspective this is typically a Linux host or less often a Windows host where the containers get started and wired to the network.
+- A containers control plane that is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers. This is also sometimes referred to as the container orchestration layer.
+- A containers data plane that is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network. From a practical perspective this is typically a Linux host or less often a Windows host where the containers get started and wired to the network.
 
 And now the tricky part. Modern containers-based solutions are usually implemented in two main logical pieces:
 
