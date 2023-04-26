@@ -30,10 +30,12 @@ While data in transit and data at rest may have slightly different risk profiles
 
 ### Class Questions
 - 1.From your day to day computer use, provide examples of when data is at rest and when it is in transit.
+
 When I am doing absolutely nothing, all the pages I am writing for my stories is data at rest. Its not moving, I am not sending it to a publisher, and its not being edited. 
 When I send it to the printer to giver her a hard copy, or I email her the finished manuscript, that is data moving from my computer to other sources for processing and use.
 
 
 - 2. Explain the role data encryption with regards to the CIA triad.
+
 Encryption provides confidentiality of the data to only those who are authorized and have the password. It also helps protect integrity by limiting anyone who can try to edit the data. It does limit access in a sense, but in a good way.
 
