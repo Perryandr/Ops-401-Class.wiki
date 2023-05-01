@@ -14,9 +14,19 @@ Major talking points when it comes to automation is robotic process automation (
 Data protection of course. More complex systems are harder to get into.
 Organizations are increasingly placing an emphasis on their digital transformation activities and, as a result, are increasing the technical complexity of their enterprise. This affects the very nature of the work organizations perform, how they stay competitive, how they interact with their customers and their overall level of efficiency. Increasing organizational complexity can lead to significant risk if cybersecurity cannot sufficiently manage the changing environment by properly defending, monitoring and responding to threats.
 
+### Is it in the future?
+Of course! As attackers become more sophisticated, you know they WILL use automation to carry out more and more attacks. Defenders must make the same adaptation to stay with or ahead of the enemy. 
+
+You must ask yourself the following question: “How will my program implement these capabilities?” The first step on your journey starts with creating a playbook for the processes you want to develop. It is very difficult to develop a process if you do not perform a detailed systematic analysis to determine each aspect of the process. Your playbook should be detailed enough to include all of the steps needed to perform the activity, as though a human is performing the function. If this level of detail is not included, then you will not be developing a process that mirrors the current human executed process, which could result in a failed automation project.
 
 
+Three basic approaches to successfully implement automation concepts include:
 
+1. Embed development capabilities in your cybersecurity team. In this way, developers report directly to cyber leadership.
+
+2. Partner cybersecurity with organizational development teams. This allows cybersecurity to leverage the capabilities of organizational development experts.
+
+3. Adopt a hybrid approach. Utilize an internal team for tactical development work and organizational development capabilities for complex integration tasks.
 
 
 ### Class Questions
