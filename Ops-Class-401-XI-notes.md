@@ -1,0 +1,29 @@
+# Cybersecurity Automation
+
+
+### What is automation? 
+Automation is the process if getting mundane and repeated tasks done faster by scripts or other computer means. It takes long tasks and processes them in mere seconds, if not minutes. Imagine robots taking over some jobs. This is possible due to automation on simpler tasks.
+
+
+### What is Cybersecurity Automation?
+Cybersecurity products designed to automate specific processes are widespread, and the likelihood is that you have already implemented automation tools within your organization. For example, vulnerability management products can be configured to automatically detect and scan devices on an enterprise network. They can then conduct an assessment based upon a set of security controls authorized by the organization. Once the assessment is complete, identified defects can be remediated.
+
+Major talking points when it comes to automation is robotic process automation (RPA) and security automation and orchestration(soar). You have most likely heard about RPA in the process of replacing jobs, specifically restaurant and check out places. Soar is specific to protecting data and assets in the network, human resources, and finance fields. 
+
+### Why are more companies moving towards Cybersecurity automation?
+Data protection of course. More complex systems are harder to get into.
+Organizations are increasingly placing an emphasis on their digital transformation activities and, as a result, are increasing the technical complexity of their enterprise. This affects the very nature of the work organizations perform, how they stay competitive, how they interact with their customers and their overall level of efficiency. Increasing organizational complexity can lead to significant risk if cybersecurity cannot sufficiently manage the changing environment by properly defending, monitoring and responding to threats.
+
+
+
+
+
+
+### Class Questions
+- 1. How would a security team benefit from implementing a SOAR solution?
+
+A security team would benefit from implementing a SOAR because it enables them to automate and simplify their incident response processes, and reduce the team response times overall improving efficiency and effectiveness. This can help protect networks and increase the effectiveness of a response and cooperation.
+
+- 2. Explain how a SOAR solution fits into the Incident Response process.
+
+A SOAR solution fits into the response process by automating and simplifying key incident response procedures like diagnosing, investigating, containing, and remediating. This helps security teams to respond faster to security incidents, reduce human error, and improve overall incident response outcomes.
