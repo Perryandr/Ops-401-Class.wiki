@@ -39,13 +39,18 @@ With administrators busy securing and maintaining all systems running onsite and
 
 - 1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
 
+It is my job to learn what the bad people are doing, how they are doing it, and to make sure we are ready to prevent and counter any attacks made against us.
 
 
 - 2. Explain what makes PowerShell such an effective attack vector.
 
-It provides cyber criminals and adversarial groups with a large attack surface. It also allows for fileless threats to be carried out. 
+It provides cyber criminals and adversarial groups with a large attack surface. It also allows for fileless threats to be carried out. It also has powerful access to system resources and API's. Essentially it is a direct bridge to the core of the computer and the OS.
 
 - 3. What are two things you can do to mitigate attacks that leverage PowerShell?
+
+- Set restrictive execution policies such as preventing USB files from activating.
+- Be controlling on what PowerShell is allowed to do and what applications have execute authority.
+
 
 
 
