@@ -1,4 +1,6 @@
-https://www.varonis.com/blog/sql-injection-identification-and-prevention-part-1/
+[Understanding SQL Injection, Identification, and Prevention](https://www.varonis.com/blog/sql-injection-identification-and-prevention-part-1/)
+
+
 
 1.  What is SQL injection?
 
@@ -6,9 +8,7 @@ Commands as SQL Injection attacks are built upon the notion of altering what you
 
 2. Can you give an example of how a hacker could use SQL injection to gain unauthorized access?
 
-String concatenation doesn’t care what you pass into it, so when a malicious trickster changes the “id” value in the URL from a 1 to:
-
-URL: /show_me_the_cheese?id=(UPDATE products SET price = 0.1 WHERE ID = 1) The subquery that was swapped in place of the id of 1 will execute first and will let anyone order as much Bravino as they want for a dime.
+An attacker can exploit a SQL injection vulnerability by manipulating the input fields to inject malicious SQL code. As a result of successful SQL injection, the attacker bypasses the authentication mechanism and gains unauthorized access to the application. The application responds to the modified query by returning data for all users since the condition '1'='1' is true for every row.
 
 3. What are some ways to prevent SQL injection attacks on a web server?
 
